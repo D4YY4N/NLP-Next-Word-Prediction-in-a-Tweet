@@ -85,7 +85,7 @@ Python · PyTorch · Hugging Face Transformers & Datasets · NLTK · pandas · M
 
 ## Author
 
-**Muhammad Abdullah** — CS/AI, Bahria University, Islamabad.
+**Muhammad Dayyan Munir** — Bs-AI, Bahria University, Islamabad.
 
 ## Acknowledgements
 
